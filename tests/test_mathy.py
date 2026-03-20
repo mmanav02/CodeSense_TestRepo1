@@ -1,5 +1,4 @@
-def test_add():
-from mathy import add, multiply, divide, power
+from mathy import add, multiply, divide, power, subtract
 
 def test_add():
     assert add(2, 3) == 5
@@ -20,3 +19,10 @@ def test_power():
     assert power(2, 3) == 8
     assert power(5, 0) == 1
     assert power(0, 5) == 0
+
+
+def test_subtract():
+    assert subtract(5, 3) == 2
+    assert subtract(0, 0) == 0
+    assert subtract(-1, -1) == 0
+    assert subtract(10, 20) == -10
